@@ -407,9 +407,9 @@ Ongoing:    Maturity assessment vs ZTMM scorecard
 
 ## Related Frameworks
 
-- [NIST SP 800-207 — ZTA Seven Tenets](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) — the architectural foundation underneath the maturity model.
-- [NIST SP 800-207A — PDP/PEP/PA/PIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207A/CSW-NIST-800-207A-Technical-Runbook.md) — the logical-component view that aligns with the ZTMM "Optimal" tier.
-- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Technical-Runbook.md) — when CISA ZTMM is being mapped to a federal control baseline.
+- [NIST SP 800-207 — ZTA Seven Tenets](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) — the architectural foundation underneath the maturity model.
+- [NIST SP 800-207A — PDP/PEP/PA/PIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207A/CSW-NIST-800-207A-Reference-Design.md) — the logical-component view that aligns with the ZTMM "Optimal" tier.
+- [NIST SP 800-53 Rev 5](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-53/CSW-NIST-800-53-Reference-Design.md) — when CISA ZTMM is being mapped to a federal control baseline.
 
 ---
 
@@ -425,4 +425,4 @@ Ongoing:    Maturity assessment vs ZTMM scorecard
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
